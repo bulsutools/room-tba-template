@@ -38,8 +38,8 @@ export type CampusGateRowValidation = {
 };
 
 /** Rough Example University campus bounds for volunteer coordinate sanity checks. */
-export const Example University_CAMPUS_LAT_RANGE = { min: 14.15, max: 14.19 } as const;
-export const Example University_CAMPUS_LON_RANGE = { min: 121.23, max: 121.26 } as const;
+export const CAMPUS_LAT_RANGE = { min: 14.15, max: 14.19 } as const;
+export const CAMPUS_LON_RANGE = { min: 121.23, max: 121.26 } as const;
 
 const GATE_TYPES = new Set<GateType>(["vehicle", "pedestrian", "both"]);
 const VERIFIED_VALUES = new Set(["yes", "no", "true", "false", ""]);
@@ -182,17 +182,17 @@ export function validateCampusGateRow(
   }
 
   if (lat !== null) {
-    if (lat < Example University_CAMPUS_LAT_RANGE.min || lat > Example University_CAMPUS_LAT_RANGE.max) {
+    if (lat < CAMPUS_LAT_RANGE.min || lat > CAMPUS_LAT_RANGE.max) {
       errors.push(
-        `lat ${lat} is outside Example University campus range (${Example University_CAMPUS_LAT_RANGE.min}–${Example University_CAMPUS_LAT_RANGE.max})`,
+        `lat ${lat} is outside Example University campus range (${CAMPUS_LAT_RANGE.min}–${CAMPUS_LAT_RANGE.max})`,
       );
     }
   }
 
   if (lon !== null) {
-    if (lon < Example University_CAMPUS_LON_RANGE.min || lon > Example University_CAMPUS_LON_RANGE.max) {
+    if (lon < CAMPUS_LON_RANGE.min || lon > CAMPUS_LON_RANGE.max) {
       errors.push(
-        `lon ${lon} is outside Example University campus range (${Example University_CAMPUS_LON_RANGE.min}–${Example University_CAMPUS_LON_RANGE.max})`,
+        `lon ${lon} is outside Example University campus range (${CAMPUS_LON_RANGE.min}–${CAMPUS_LON_RANGE.max})`,
       );
     }
   }

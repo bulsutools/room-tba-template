@@ -34,7 +34,7 @@
   import {
     DISCORD_URL,
     MESSENGER_CONTRIBUTE_TARGET,
-    Example University_TOOLS_URL,
+    CAMPUS_TOOLS_URL,
   } from "@constants/community-links";
   import OnlineCounter from "../OnlineCounter.svelte";
   import Avatar from "../Avatar.svelte";
@@ -532,7 +532,7 @@
             <SettingsRow
               icon={Globe}
               label="campus-tools"
-              href={Example University_TOOLS_URL}
+              href={CAMPUS_TOOLS_URL}
               external
             />
           </SettingsSection>

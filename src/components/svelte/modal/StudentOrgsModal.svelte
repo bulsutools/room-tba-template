@@ -10,7 +10,7 @@
   } from "@lib/store.svelte";
   import ModalHeader from "./ModalHeader.svelte";
   import { openCampusBrowse } from "@lib/browse-campus";
-  import { Example University_OSA_ORGANIZATIONS_URL } from "@constants/community-links";
+  import { CAMPUS_OSA_ORGANIZATIONS_URL } from "@constants/community-links";
 
   function browseOrganizations() {
     openCampusBrowse(queryStore, sidePanelStore, "organizations");
@@ -67,7 +67,7 @@
     </button>
     <a
       class="orgs-modal__btn"
-      href={Example University_OSA_ORGANIZATIONS_URL}
+      href={CAMPUS_OSA_ORGANIZATIONS_URL}
       target="_blank"
       rel="noopener noreferrer"
     >

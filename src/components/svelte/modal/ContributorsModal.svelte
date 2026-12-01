@@ -2,7 +2,7 @@
   import { onMount } from "svelte";
   import { designers } from "@constants/contributors";
   import {
-    Example University_TOOLS_URL,
+    CAMPUS_TOOLS_URL,
     DISCORD_URL,
     MESSENGER_CONTRIBUTE_TARGET,
     MESSENGER_MAINTAIN_TARGET,
@@ -163,7 +163,7 @@
         </li>
         <li>
           <a
-            href={Example University_TOOLS_URL}
+            href={CAMPUS_TOOLS_URL}
             target="_blank"
             rel="noopener noreferrer"
             class="inline-link">campus-tools</a
