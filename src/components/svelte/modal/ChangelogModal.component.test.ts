@@ -16,10 +16,10 @@ describe("ChangelogModal", () => {
     ).toBeVisible();
     // The dialog's X is the one close; no second Close button in the body.
     expect(screen.queryByRole("button", { name: /^close$/i })).toBeNull();
-    // The changelog itself renders in the modal — no second click needed (#5).
-    const versions = screen.getAllByRole("heading", { level: 3 });
-    expect(versions.length).toBeGreaterThan(1);
-    expect(versions[0]?.textContent).toMatch(/^v\d+\.\d+\.\d+/);
+    // The template changelog is empty until the first release; the modal says so.
+    expect(
+      screen.getByText(/there are no changelog entries/i),
+    ).toBeInTheDocument();
     expect(
       screen.queryByRole("button", { name: /reload to update/i }),
     ).toBeNull();
