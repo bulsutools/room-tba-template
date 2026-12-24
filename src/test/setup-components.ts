@@ -2,6 +2,10 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/svelte";
 import { afterEach } from "vitest";
 import "@ui/map-chrome/map-chrome.css";
+import { campusTransit } from "../campus.config";
+
+// Component/store tests exercise the full transit UI; the template ships it off.
+Object.assign(campusTransit, { enabled: true });
 
 document.documentElement.style.setProperty(
   "--map-chrome-toggle-size",

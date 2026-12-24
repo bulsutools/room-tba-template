@@ -1,10 +1,6 @@
 {
   "building:Science Annex": {
-    "streetViewHeadings": [
-      159,
-      214,
-      269
-    ],
+    "streetViewHeadings": [159, 214, 269],
     "streetViewPanoId": "wV4r1MZug8UnL2mEU0OtWA",
     "commons": [
       {
@@ -16,20 +12,12 @@
     ]
   },
   "building:Central Park": {
-    "streetViewHeadings": [
-      233,
-      288,
-      343
-    ],
+    "streetViewHeadings": [233, 288, 343],
     "streetViewPanoId": "CAoSFkNJSE0wb2dLRUlDQWdJREUwYVhZT1E.",
     "streetViewCopyright": "\u00a9 Example Photographer"
   },
   "building:Veterinary Clinic": {
-    "streetViewHeadings": [
-      29,
-      84,
-      139
-    ],
+    "streetViewHeadings": [29, 84, 139],
     "streetViewPanoId": "ccZ67YBn9bS0134vTWrAAw",
     "commons": [
       {
@@ -47,19 +35,11 @@
     ]
   },
   "dorm:Campus Heights Residences": {
-    "streetViewHeadings": [
-      6,
-      61,
-      116
-    ],
+    "streetViewHeadings": [6, 61, 116],
     "streetViewPanoId": "kQ9CVamNbadixlLz8p6UcQ"
   },
   "place:Chapel on the Green": {
-    "streetViewHeadings": [
-      275,
-      330,
-      25
-    ],
+    "streetViewHeadings": [275, 330, 25],
     "streetViewPanoId": "ewHMeO-acWQMzd8Vs2kwyA",
     "commons": [
       {
@@ -71,11 +51,7 @@
     ]
   },
   "organization:Example Research Institute": {
-    "streetViewHeadings": [
-      84,
-      139,
-      194
-    ],
+    "streetViewHeadings": [84, 139, 194],
     "streetViewPanoId": "lx0YykoSshY3ddEwO8pIfA",
     "commons": [
       {

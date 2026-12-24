@@ -11,7 +11,7 @@ import { parseDays, parseScheduleTime } from "./schedule-renderer";
  */
 const ABBREVIATIONS: readonly [RegExp, string][] = [
   [/\bOPark\b/g, "Main Hall Park"],
-  [/\bMain\b/g, "the Main Hall"],
+  [/\bMain\b(?!\s+Hall)/g, "the Main Hall"],
 ];
 
 export function expandCampusAbbreviations(text: string): string {

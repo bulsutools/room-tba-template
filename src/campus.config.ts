@@ -11,7 +11,8 @@
 export const campusSite = {
   url: "https://room-tba.campus.tools",
   name: "Room TBA",
-  title: "Room TBA | Find Rooms, Buildings, Colleges, and Divisions on Your Campus",
+  title:
+    "Room TBA | Find Rooms, Buildings, Colleges, and Divisions on Your Campus",
   description:
     "Room TBA helps students find rooms, buildings, colleges, and divisions across their campus.",
 } as const;
@@ -96,6 +97,6 @@ export const campusCommunity = {
   instagramUrl: "https://instagram.com/campus.tools",
   osaOrganizationsUrl: "https://orgs.campus.tools/orgs",
   /** Messenger group chat invites (targets for redirect workers). */
-  messengerContributeTarget: "https://m.me/j/YOUR_GROUP/",
-  messengerMaintainTarget: "https://m.me/j/YOUR_GROUP/",
+  messengerContributeTarget: "https://m.me/j/YOUR_CONTRIBUTE_GROUP/",
+  messengerMaintainTarget: "https://m.me/j/YOUR_MAINTAIN_GROUP/",
 } as const;

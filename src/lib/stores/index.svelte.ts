@@ -285,7 +285,8 @@ class LocationStore {
             "error",
           );
           this.stopTracking();
-          this.failure = "You appear to be outside the Example University campus.";
+          this.failure =
+            "You appear to be outside the Example University campus.";
           return;
         }
 

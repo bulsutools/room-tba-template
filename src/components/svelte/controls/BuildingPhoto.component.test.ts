@@ -164,7 +164,7 @@ describe("BuildingPhoto", () => {
       },
     });
     const trigger = screen.getByRole("button", {
-      name: /view veterinary teaching hospital photo full screen/i,
+      name: /view veterinary clinic photo full screen/i,
     });
     await fireEvent.pointerDown(trigger, { clientX: 300 });
     await fireEvent.pointerUp(trigger, { clientX: 120 });

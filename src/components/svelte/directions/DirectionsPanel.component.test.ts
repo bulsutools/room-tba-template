@@ -95,12 +95,15 @@ describe("DirectionsPanel", () => {
     await tick();
 
     locationStore.coords = null;
-    locationStore.failure = "You appear to be outside the Example University campus.";
+    locationStore.failure =
+      "You appear to be outside the Example University campus.";
     await tick();
 
     expect(directionsStore.origin).toBeNull();
     expect(directionsStore.journeys).toEqual([]);
-    expect(screen.getByText(/outside the Example University campus/)).toBeInTheDocument();
+    expect(
+      screen.getByText(/outside the Example University campus/),
+    ).toBeInTheDocument();
     locationStore.coords = null;
   });
 

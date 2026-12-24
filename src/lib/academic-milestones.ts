@@ -57,9 +57,15 @@ const SURFACED: { pattern: RegExp; display: string }[] = [
   { pattern: /^final examinations/i, display: "Final examinations" },
   { pattern: /grade submission/i, display: "Grade submission deadline" },
   { pattern: /^christmas vacation/i, display: "Christmas vacation" },
-  { pattern: /^campus commencement/i, display: "Example University commencement" },
+  {
+    pattern: /^campus commencement/i,
+    display: "Example University commencement",
+  },
   { pattern: /hooding ceremony/i, display: "Graduate hooding ceremony" },
-  { pattern: /^campus foundation day/i, display: "Example University Foundation Day" },
+  {
+    pattern: /^campus foundation day/i,
+    display: "Example University Foundation Day",
+  },
   { pattern: /^loyalty day/i, display: "Loyalty Day" },
 ];
 

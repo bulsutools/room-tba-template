@@ -82,7 +82,9 @@ describe("AcademicCalendarScreen", () => {
     }
     expect(
       screen
-        .getByText("May differ from the official Example University academic calendar")
+        .getByText(
+          "May differ from the official Example University academic calendar",
+        )
         .closest("details"),
     ).not.toHaveAttribute("open");
   });
@@ -108,7 +110,9 @@ describe("AcademicCalendarScreen", () => {
   test("shows the community-data disclaimer", () => {
     render(AcademicCalendarScreen);
     expect(
-      screen.getByText("May differ from the official Example University academic calendar"),
+      screen.getByText(
+        "May differ from the official Example University academic calendar",
+      ),
     ).toBeTruthy();
     expect(screen.getByRole("note").textContent).toContain("Registrar");
   });

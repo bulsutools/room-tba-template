@@ -63,7 +63,6 @@ const description =
             <tr><td><code>src/constants/jeepney-routes.ts</code> + <code>jeepney-geometries.json</code></td><td>Example University jeepney routes. Replace with your routes, or set <code>campusTransit.enabled: false</code> if your campus has no equivalent.</td></tr>
             <tr><td><code>scripts/import-portal-classes.ts</code></td><td>portal is Example University's course system. You don’t have portal.</td></tr>
             <tr><td><code>scripts/import-final-exams.ts</code></td><td>Reads Example University the registrar finals JSON.</td></tr>
-            <tr><td><code>scripts/import-osa-organizations.ts</code> + <code>scripts/import-campus-office-directory.ts</code></td><td>Example University org and office directories.</td></tr>
             <tr><td><code>astro.config.mjs</code> <code>site</code></td><td>Hardcoded to <code>room-tba.campus.tools</code>.</td></tr>
             <tr><td>The database contents</td><td>Every row is Example University. The schema stays and the data goes.</td></tr>
           </tbody>
@@ -142,7 +141,7 @@ bunx drizzle-kit push</code></pre>
       <ul>
         <li>Replace <code>public/room_info.json</code> with your buildings (or delete it and seed the DB directly).</li>
         <li>Replace the routes in <code>src/constants/jeepney-routes.ts</code> and <code>jeepney-geometries.json</code> with your campus transit, or leave them and set <code>campusTransit.enabled: false</code>.</li>
-        <li>Delete the Example University import scripts you can’t reuse, which are <code>import-portal-classes.ts</code>, <code>import-final-exams.ts</code>, <code>import-osa-organizations.ts</code> and <code>import-campus-office-directory.ts</code>. Keep them as reference while you write your own.</li>
+        <li>Delete the Example University import scripts you can’t reuse, which are <code>import-portal-classes.ts</code> and <code>import-final-exams.ts</code>. Keep them as reference while you write your own.</li>
         <li>Delete <code>src/pages/wiki/section-times.astro</code> (the Example University section-code glossary) and its card on the wiki index.</li>
       </ul>
 

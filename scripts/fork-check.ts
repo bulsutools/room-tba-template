@@ -18,8 +18,14 @@ import { readFileSync } from "node:fs";
 type Marker = { pattern: RegExp; hint: string };
 
 const markers: Marker[] = [
-  { pattern: /\buplb\b/gi, hint: "Example University name — rebrand to your campus." },
-  { pattern: /campus-tools/gi, hint: "campus-tools org/domain — your org/domain." },
+  {
+    pattern: /\buplb\b/gi,
+    hint: "Example University name — rebrand to your campus.",
+  },
+  {
+    pattern: /campus-tools/gi,
+    hint: "campus-tools org/domain — your org/domain.",
+  },
   {
     pattern: /room-tba\.campus\.tools/gi,
     hint: "Production URL — set to your domain (also astro.config.mjs `site:`).",
@@ -48,7 +54,10 @@ const markers: Marker[] = [
     pattern: /\bHALL\b/g,
     hint: "Example University building code (Physical Sciences Lecture Hall).",
   },
-  { pattern: /\bSciHall\b/g, hint: "Example University building alias (Physical Sciences)." },
+  {
+    pattern: /\bSciHall\b/g,
+    hint: "Example University building alias (Physical Sciences).",
+  },
   {
     pattern: /\bMain\b|\bMain Hall\b/g,
     hint: "Example University landmark — your campus landmark, or remove copy.",
@@ -151,7 +160,9 @@ const hits = scan();
 
 if (hits.length === 0) {
   if (!silent)
-    console.log("fork:check passed — no Example University-specific strings found.");
+    console.log(
+      "fork:check passed — no Example University-specific strings found.",
+    );
   process.exit(0);
 }
 

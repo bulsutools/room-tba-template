@@ -30,7 +30,10 @@ export type PortalPageMeta = {
 };
 
 /** Read pagination metadata from portal list responses (`classes.total`, `last_page`, etc.). */
-export function readPortalPageMeta(payload: unknown, page: number): PortalPageMeta {
+export function readPortalPageMeta(
+  payload: unknown,
+  page: number,
+): PortalPageMeta {
   const obj =
     payload !== null && typeof payload === "object"
       ? (payload as Record<string, unknown>)

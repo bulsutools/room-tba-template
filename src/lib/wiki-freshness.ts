@@ -3,7 +3,7 @@
 // instead of reading as if the event were still ahead.
 
 /** Last day of the Entrance Exam cycle the Entrance Exam article was written for. */
-export const Entrance Exam_EXAM_LAST_DAY = "2026-08-02";
+export const ENTRANCE_EXAM_LAST_DAY = "2026-08-02";
 
 /**
  * True once `isoDay` (YYYY-MM-DD) is over in Manila time. The day itself still

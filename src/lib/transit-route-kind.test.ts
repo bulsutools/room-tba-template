@@ -23,12 +23,18 @@ describe("transitRouteKind", () => {
     expect(
       transitRouteKind({ id: "new-route", name: "X → Y (Commuter Bus)" }),
     ).toBe("bus");
-    expect(transitRouteNoun({ id: "campus-to-diliman", name: "Example University → Diliman" })).toBe(
-      "bus route",
-    );
-    expect(transitStopNoun({ id: "campus-to-diliman", name: "Example University → Diliman" })).toBe(
-      "Bus stop",
-    );
+    expect(
+      transitRouteNoun({
+        id: "campus-to-diliman",
+        name: "Example University → Diliman",
+      }),
+    ).toBe("bus route");
+    expect(
+      transitStopNoun({
+        id: "campus-to-diliman",
+        name: "Example University → Diliman",
+      }),
+    ).toBe("Bus stop");
   });
 
   test("the bundled Example University <-> Buendia DLTB buses are buses with no quoted fare", () => {
@@ -119,7 +125,10 @@ describe("routeFareInfo", () => {
   });
 
   test("the SNODLOB e-jeep has the verified campus fare", () => {
-    const route = { id: "snodlob", name: "Example University Loop (SNODLOB e-jeep)" };
+    const route = {
+      id: "snodlob",
+      name: "Example University Loop (SNODLOB e-jeep)",
+    };
     expect(routeFareInfo(route)).toMatchObject({
       kind: "fixed",
       fare: { regular: 14, discounted: 12 },
@@ -140,10 +149,14 @@ describe("routeFareInfo", () => {
 
   test("DLTB links to tickets; unverified buses quote nothing", () => {
     expect(
-      routeFareInfo({ id: "campus-to-diliman", name: "Example University → Example University Diliman" }).kind,
+      routeFareInfo({
+        id: "campus-to-diliman",
+        name: "Example University → Example University Diliman",
+      }).kind,
     ).toBe("ticketed");
     expect(
-      routeFareInfo({ id: "lb-to-buendia", name: "your campus → Buendia" }).kind,
+      routeFareInfo({ id: "lb-to-buendia", name: "your campus → Buendia" })
+        .kind,
     ).toBe("unverified");
   });
 });

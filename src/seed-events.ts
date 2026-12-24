@@ -51,7 +51,8 @@ const seedEvents = [
     event: {
       slug: "university-graduation-2026",
       title: "University Graduation",
-      description: "Example University University Graduation ceremony at Copeland Gymnasium.",
+      description:
+        "Example University University Graduation ceremony at Copeland Gymnasium.",
       category: "ceremony" as const,
       startsAt: "2026-07-04T08:00:00+08:00",
       endsAt: "2026-07-04T17:00:00+08:00",
@@ -96,7 +97,8 @@ const seedEvents = [
     event: {
       slug: "campus-cas-testimonials-2026",
       title: "Example University CAS Testimonials",
-      description: "Example University College of Arts and Sciences testimonials.",
+      description:
+        "Example University College of Arts and Sciences testimonials.",
       category: "ceremony" as const,
       startsAt: "2026-07-02T07:30:00+08:00",
       endsAt: "2026-07-02T12:00:00+08:00",

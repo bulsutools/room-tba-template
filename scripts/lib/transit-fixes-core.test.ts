@@ -114,7 +114,11 @@ describe("planTransitFixes", () => {
           fareDiscounted: 16,
         }),
         // DLTB is ticketed online; its stored fare is left alone.
-        route({ id: "campus-to-diliman", fareRegular: 165, fareDiscounted: 132 }),
+        route({
+          id: "campus-to-diliman",
+          fareRegular: 165,
+          fareDiscounted: 132,
+        }),
       ],
       [],
       campus,

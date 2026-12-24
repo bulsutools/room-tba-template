@@ -232,10 +232,7 @@ describe("Ridge Trail data", () => {
     const [peak] = SUMMIT_TRAIL_STOPS.slice(-1);
     const [sipitPeak] = RIDGE_TRAIL_STOPS.slice(-1);
     expect(sipitPeak?.osmNode).toBe(332020189);
-    expect([sipitPeak?.lon, sipitPeak?.lat]).toEqual([
-      peak?.lon,
-      peak?.lat,
-    ]);
+    expect([sipitPeak?.lon, sipitPeak?.lat]).toEqual([peak?.lon, peak?.lat]);
     expect(trailStopForPlace(SUMMIT_PEAK_2_PLACE)?.id).toBe("peak-2");
   });
 

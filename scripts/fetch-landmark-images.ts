@@ -132,7 +132,9 @@ async function commonsQuery(params: Record<string, string>) {
  * photos. Each file here was checked by hand.
  */
 const PINNED_COMMONS: Record<string, string[]> = {
-  "place:Example University Main Hall (Main Hall Park)": ["File:Example University Main Hall Statue.jpg"],
+  "place:Example University Main Hall (Main Hall Park)": [
+    "File:Example University Main Hall Statue.jpg",
+  ],
 };
 
 async function commonsImagesFor(target: Target): Promise<CommonsImage[]> {

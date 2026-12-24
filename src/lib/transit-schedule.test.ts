@@ -22,7 +22,9 @@ describe("summarizeSchedule", () => {
     expect(routeScheduleSummary("buendia-to-campus").hours).toBe(
       "Daily, 6:00 PM",
     );
-    expect(routeScheduleSummary("campus-to-diliman").frequency).toBe("3 trips a day");
+    expect(routeScheduleSummary("campus-to-diliman").frequency).toBe(
+      "3 trips a day",
+    );
   });
 
   test("shows a service window when the route runs all day", () => {

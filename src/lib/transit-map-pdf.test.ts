@@ -565,7 +565,7 @@ describe("signboardWords", () => {
       "JUBILEEVILLE",
     ]);
     expect(signboardWords("Example University Loop (SNODLOB e-jeep)")).toEqual([
-      "Example University LOOP",
+      "EXAMPLE UNIVERSITY LOOP",
       "SNODLOB E-JEEP",
     ]);
     expect(signboardWords("Kaliwa")).toEqual(["KALIWA", ""]);
@@ -592,10 +592,10 @@ describe("shortStopLabel", () => {
 
   test("cuts long names at a word", () => {
     const label = shortStopLabel(
-      "Example University Landscape Horticulture Research and Development Facility",
+      "Example Campus Landscape Horticulture Research and Development Facility",
     );
     expect(label.length).toBeLessThanOrEqual(30);
-    expect(label).toMatch(/^Example University Landscape Horticulture.*\.\.\.$/);
+    expect(label).toMatch(/^Example Campus Landscape.*\.\.\.$/);
   });
 });
 

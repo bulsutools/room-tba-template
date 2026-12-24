@@ -131,7 +131,8 @@ function inferTiers(issue: Issue): {
 
   if (/portal|import.*class|schedule import|term_id|1252|1253/i.test(text)) {
     tiers.add("unit");
-    spec = spec || "Fixture JSON unit tests in src/lib/portal or schedule-import";
+    spec =
+      spec || "Fixture JSON unit tests in src/lib/portal or schedule-import";
     notes = notes
       ? `${notes}; portal --fetch manual only`
       : "portal --fetch manual only";

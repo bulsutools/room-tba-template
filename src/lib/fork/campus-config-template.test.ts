@@ -62,7 +62,7 @@ describe("vercelDeployUrl", () => {
     expect(params.get("env")).toBe(
       "DATABASE_URL,ADMIN_SESSION_SECRET,ISR_BYPASS_TOKEN,PUBLIC_TURNSTILE_SITE_KEY,TURNSTILE_SECRET_KEY",
     );
-    expect(params.get("project-name")).toBe("example-campus-room-tba");
+    expect(params.get("project-name")).toBe("ssu-room-tba");
   });
 
   test("URL-encodes the raw href", () => {
@@ -88,7 +88,9 @@ describe("generateCampusConfig", () => {
     expect(output).toContain(
       "Find Rooms and Buildings at Sample State University",
     );
-    expect(output).toContain('url: "https://example-campus-room-tba.vercel.app"');
+    expect(output).toContain(
+      'url: "https://example-campus-room-tba.vercel.app"',
+    );
     // Coordinates trimmed to 6 decimals, zoom to 2.
     expect(output).toContain("center: [121.241259, 14.163237]");
     expect(output).toContain("zoom: 15.81");
@@ -108,7 +110,9 @@ describe("generateCampusConfig", () => {
 
   test("generated module exports the values the fork asked for", async () => {
     const module = await loadGenerated(sample);
-    expect(module.campusSite.url).toBe("https://example-campus-room-tba.vercel.app");
+    expect(module.campusSite.url).toBe(
+      "https://example-campus-room-tba.vercel.app",
+    );
     expect(module.campusMap.maxBounds).toEqual([
       [121.168, 14.095],
       [121.335, 14.215],

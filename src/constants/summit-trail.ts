@@ -39,8 +39,7 @@ export type TrailStop = {
 };
 
 /** Directory pins the trail starts and ends at. */
-export const SUMMIT_TRAILHEAD_PLACE =
-  "Riverside trailhead";
+export const SUMMIT_TRAILHEAD_PLACE = "Riverside trailhead";
 export const SUMMIT_PEAK_2_PLACE = "North Peak";
 
 const PEAK_2 = { lon: 121.193905, lat: 14.135847, osmNode: 332020189 };
@@ -355,7 +354,12 @@ export const RIDGE_TRAIL_STOPS: readonly TrailStop[] = [
     lon: 121.1882616,
     lat: 14.106425,
     osmNode: 2921523376,
-    aliases: ["Ridge trailhead", "the south trailhead", "South Barangay", "the south province"],
+    aliases: [
+      "Ridge trailhead",
+      "the south trailhead",
+      "South Barangay",
+      "the south province",
+    ],
   },
   {
     id: "ridge-junction",
@@ -447,5 +451,4 @@ export const SUMMIT_TRAIL_STATIONS_SOURCE_ID = "summit-trail-stations";
 export const SUMMIT_TRAIL_STATIONS_LAYER_ID = "summit-trail-stations";
 export const SUMMIT_TRAIL_STATION_LABELS_LAYER_ID =
   "summit-trail-station-labels";
-export const SUMMIT_TRAIL_SELECTED_LAYER_ID =
-  "summit-trail-station-selected";
+export const SUMMIT_TRAIL_SELECTED_LAYER_ID = "summit-trail-station-selected";

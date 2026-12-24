@@ -104,7 +104,7 @@ describe("parseDirectionsReferences", () => {
     const refs = parseDirectionsReferences(
       "The tall building to the LEFT of Main, beside the registrar. Has galleries.",
     );
-    expect(refs.map((r) => r.phrase)).toEqual(["Main", "the registrar"]);
+    expect(refs.map((r) => r.phrase)).toEqual(["Main", "registrar"]);
   });
 
   test("ignores vague proximity, which is true at 300 m and only adds noise", () => {

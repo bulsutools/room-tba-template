@@ -2,37 +2,24 @@
   "_meta": {
     "description": "Example campus room information database - directions and details",
     "last_updated": "2026-01-01",
-    "sources": [
-      "Campus registrar export",
-      "Student knowledge"
-    ],
+    "sources": ["Campus registrar export", "Student knowledge"],
     "notes": "Coordinates left blank for future mapping. Directions compiled from various sources."
   },
   "buildings": {
     "Science Hall": {
-      "aliases": [
-        "Sci Hall",
-        "Science Building",
-        "SH"
-      ],
+      "aliases": ["Sci Hall", "Science Building", "SH"],
       "description": "Main building for the sciences.",
       "general_directions": "From the main gate, walk straight to the central quad. Science Hall is the large building on the north side.",
       "coordinates": ""
     },
     "Library": {
-      "aliases": [
-        "Main Library",
-        "LIB"
-      ],
+      "aliases": ["Main Library", "LIB"],
       "description": "Central library and study space.",
       "general_directions": "Enter through the main gate and follow the path to the central quad; the Library faces the quad.",
       "coordinates": ""
     },
     "Student Center": {
-      "aliases": [
-        "Student Union",
-        "UC"
-      ],
+      "aliases": ["Student Union", "UC"],
       "description": "Student organizations, food court, and event space.",
       "general_directions": "From the central quad, take the east path; the Student Center is the building with the large mural.",
       "coordinates": ""

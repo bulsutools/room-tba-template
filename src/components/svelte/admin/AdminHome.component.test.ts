@@ -131,7 +131,11 @@ describe("AdminHome (auth audit item 15)", () => {
         : new Response(JSON.stringify(DASHBOARD)),
     );
     const { container } = render(AdminHome, {
-      viewer: { username: "example-contributor", displayName: "Stimmie", role: "admin" },
+      viewer: {
+        username: "example-contributor",
+        displayName: "Stimmie",
+        role: "admin",
+      },
     });
     expect(await screen.findByTestId("pending-reviews")).toHaveTextContent("4");
     expect(

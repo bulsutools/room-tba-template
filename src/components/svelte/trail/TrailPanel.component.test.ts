@@ -58,7 +58,7 @@ describe("TrailPanel", () => {
     ).toBeInTheDocument();
     expect(screen.getByText(/PHP 10 per person/)).toBeInTheDocument();
     expect(screen.getByText(/PHP 500 per group per night/)).toBeInTheDocument();
-    expect(screen.getByText(/+63 900 000 0000/)).toBeInTheDocument();
+    expect(screen.getByText(/\+63 900 000 0000/)).toBeInTheDocument();
     expect(document.body.textContent).not.toMatch(/guide/);
     expect(document.body.textContent).not.toContain("06:00");
     expect(document.body.textContent).not.toMatch(/Wilderness Zone start/);

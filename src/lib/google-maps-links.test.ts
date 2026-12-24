@@ -19,7 +19,7 @@ describe("getGoogleMapsPinUrl", () => {
 
   test("searches for a named entity instead of opening raw coordinates", () => {
     expect(getGoogleMapsPinUrl(14.6532, 121.0689, "Test Hall")).toBe(
-      "https://www.google.com/maps/search/?api=1&query=Test%20Hall%2C%20Example University%2C%20Los%20Ba%C3%B1os",
+      "https://www.google.com/maps/search/?api=1&query=Test%20Hall%2C%20Example%20University%2C%20your%20campus",
     );
   });
 

@@ -1343,7 +1343,9 @@ export async function renderTransitMapPdf(input: {
   const pdf = await PDFDocument.create();
   pdf.setTitle("Example University Jeeps & Buses");
   pdf.setAuthor("Room TBA");
-  pdf.setSubject("Printable map of Example University jeep and bus routes and stops");
+  pdf.setSubject(
+    "Printable map of Example University jeep and bus routes and stops",
+  );
   pdf.setCreator("Room TBA (room-tba.campus.tools)");
   pdf.setLanguage("en-PH");
   pdf.setCreationDate(generatedAt);
@@ -1556,7 +1558,11 @@ export async function renderTransitMapPdf(input: {
       },
     ];
   } else {
-    intro = [{ text: "Mga jeep at bus sa Example University at kung saan sila humihinto." }];
+    intro = [
+      {
+        text: "Mga jeep at bus sa Example University at kung saan sila humihinto.",
+      },
+    ];
   }
   const INTRO_SIZE = 11;
   const INTRO_LEAD = 13.5;

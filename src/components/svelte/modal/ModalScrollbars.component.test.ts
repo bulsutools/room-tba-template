@@ -65,12 +65,13 @@ describe("modal scroll chrome", () => {
       "https://upsked.com/",
     );
     expect(screen.getByText(/John Paul Poliquit/)).toBeVisible();
-    expect(screen.getByRole("link", { name: "Example University Trail" })).toHaveAttribute(
-      "href",
-      "https://directory.campus.tools/",
-    );
+    expect(
+      screen.getByRole("link", { name: "Example University Trail" }),
+    ).toHaveAttribute("href", "https://directory.campus.tools/");
     expect(screen.getByText(/Bernard Jezua Tandang/)).toBeVisible();
-    expect(screen.getByRole("link", { name: "the campus mountaineering club" })).toHaveAttribute(
+    expect(
+      screen.getByRole("link", { name: "the campus mountaineering club" }),
+    ).toHaveAttribute(
       "href",
       "https://chromewebstore.google.com/detail/portalsu/mkdgckblaojfigmbnknehcmnjpkcehcj",
     );

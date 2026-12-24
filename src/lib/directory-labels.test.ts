@@ -48,15 +48,19 @@ describe("directory labels", () => {
     expect(
       displayOrgName("ALLIANCE OF DEVELOPMENT COMMUNICATION STUDENTS (ADCS)"),
     ).toBe("Alliance of Development Communication Students (ADCS)");
-    expect(displayOrgName("ALYANSA NG MGA KABITENYO SA Example University (ANAK-Example University)")).toBe(
-      "Alyansa ng mga Kabitenyo sa Example University (ANAK-Example University)",
+    expect(
+      displayOrgName(
+        "ALYANSA NG MGA KABITENYO SA EXAMPLE UNIVERSITY (ANAK-EXAMPLE UNIVERSITY)",
+      ),
+    ).toBe(
+      "Alyansa ng mga Kabitenyo sa Example University (ANAK-EXAMPLE UNIVERSITY)",
     );
     expect(displayOrgName("CALAMBEÑOS (UP CALAMBEÑOS)")).toBe(
       "Calambeños (UP CALAMBEÑOS)",
     );
-    expect(displayOrgName("ACTUARIAL SCIENCE SOCIETY (Example University ActSS)")).toBe(
-      "Actuarial Science Society (Example University ActSS)",
-    );
+    expect(
+      displayOrgName("ACTUARIAL SCIENCE SOCIETY (Example University ActSS)"),
+    ).toBe("Actuarial Science Society (Example University ActSS)");
     expect(displayOrgName("PAINTERS' CLUB (UPPC)")).toBe(
       "Painters' Club (UPPC)",
     );

@@ -137,7 +137,10 @@ describe("landmarkImages", () => {
 
     // Same name under another kind is a different entry.
     expect(
-      landmarkImages({ kind: "organization", name: "Campus Heights Residences" }),
+      landmarkImages({
+        kind: "organization",
+        name: "Campus Heights Residences",
+      }),
     ).toEqual([]);
   });
 

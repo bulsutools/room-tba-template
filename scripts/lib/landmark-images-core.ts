@@ -196,7 +196,10 @@ export function titleNamesPlace(title: string, name: string): boolean {
   return name
     .split(/[^\p{L}\p{N}]+/u)
     .filter(
-      (word) => /^[A-Z]{2,6}$/.test(word) && word !== "Example University" && word !== "UP",
+      (word) =>
+        /^[A-Z]{2,6}$/.test(word) &&
+        word !== "Example University" &&
+        word !== "UP",
     )
     .some((acronym) => initials.includes(acronym.toLowerCase()));
 }

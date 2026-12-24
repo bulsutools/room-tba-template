@@ -30,7 +30,9 @@ export function portalImportExitCode(code: PortalImportErrorCode): number {
   return PORTAL_IMPORT_EXIT[code];
 }
 
-export function classifyPortalHttpStatus(status: number): PortalImportErrorCode {
+export function classifyPortalHttpStatus(
+  status: number,
+): PortalImportErrorCode {
   if (status === 401) return "AUTH_EXPIRED";
   if (status === 403) return "FORBIDDEN";
   if (status === 429) return "RATE_LIMIT";

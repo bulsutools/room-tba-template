@@ -16,7 +16,8 @@ export const NON_ROOM_CLASS_TYPES: Readonly<
   },
   SPR: {
     label: "Special problem",
-    description: "Special-problem sections usually have no fixed room in portal.",
+    description:
+      "Special-problem sections usually have no fixed room in portal.",
   },
   PRA: {
     label: "Practicum",

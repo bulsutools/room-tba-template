@@ -210,7 +210,7 @@ describe("rankSuggestions", () => {
 
   it("resolves a place alias to the place", () => {
     const [hit] = scoreAliases(
-      "oble",
+      "main",
       [{ alias: "Main", value: "Main Hall", targetType: "place" }],
       [],
       [{ name: "Main Hall", lat: 14.165, lon: 121.24 }],

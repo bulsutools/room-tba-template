@@ -202,7 +202,8 @@ function scrubAllExports() {
 }
 
 async function resolveRawRows(options: CliOptions) {
-  const exportPath = options.fromJson ?? defaultPortalExportPath(options.termId);
+  const exportPath =
+    options.fromJson ?? defaultPortalExportPath(options.termId);
 
   if (options.fetch) {
     const bearerToken = process.env.PORTAL_BEARER_TOKEN?.trim();

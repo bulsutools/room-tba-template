@@ -442,7 +442,8 @@ export const JEEPNEY_ROUTES: JeepneyRoute[] = [
       },
       {
         name: "Headquarters",
-        description: "Stop near the Example University administrative headquarters area.",
+        description:
+          "Stop near the Example University administrative headquarters area.",
         lat: 14.16352431907233,
         lon: 121.2437220269563,
       },
@@ -570,8 +571,7 @@ export const JEEPNEY_ROUTES: JeepneyRoute[] = [
       },
       {
         name: "Summit Residence Hall (MAREHA)",
-        description:
-          "Stop at the Summit Residence Hall on Felix O. Chinte Sr.",
+        description: "Stop at the Summit Residence Hall on Felix O. Chinte Sr.",
         // ponytail: snapped to Felix O. Chinte Sr.
         lat: 14.151894,
         lon: 121.235293,
@@ -729,8 +729,7 @@ export const JEEPNEY_ROUTES: JeepneyRoute[] = [
       },
       {
         name: "CAS Annex 1 / Example University the registrar",
-        description:
-          "Stop for CAS Annex 1 and the Office of the Registrar.",
+        description: "Stop for CAS Annex 1 and the Office of the Registrar.",
         lat: 14.16567,
         lon: 121.24087,
       },
